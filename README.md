@@ -18,7 +18,7 @@ Mi objetivo es dar vida a acompañantes virtuales interactivos (**AI VTubers**),
 ### 🎥 Creación de Contenido & Comunidad
 Cuando no estoy programando o ajustando modelos de voz, me dedico a crear videos cortos, edits y transmisiones con un estilo anime, kawaii y pixel-art:
 
-* 🦊 **TikTok (`@senk089` / `@Senkoffee`):** Clips cortos de comedia, ediciones anime, bucles 8-bit, avatares 2D/PNGTuber y experimentos con voces sintetizadas.
+* 🦊 **TikTok (`@senk089` ):** Clips cortos de comedia, ediciones anime, bucles 8-bit, avatares 2D/PNGTuber y experimentos con voces sintetizadas.
 * 📺 **YouTube (`@senk089`):** Pruebas en vivo de sistemas interactivos, lectura de chat en tiempo real con IA y partidas relajadas.
 * 🎨 **Mundo VTuber & Audio:** Diseño de expresiones por capas, sincronización labial ligera (*Lip-Sync*) y clonación vocal.
 
