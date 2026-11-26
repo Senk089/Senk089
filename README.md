@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🦊✨ ¡Okaeri nasai! Bienvenido al rincón digital de **Senk089** (`@senk089` / `@Senkoffee`) ✨🍵
+# 🦊✨ ¡Okaeri nasai! Bienvenido al rincón digital de **Senk089** (`@senk089`) ✨🍵
 
 *“¡Has trabajado muy duro hoy! Ponte cómodo, tómate un tecito caliente y deja que la magia del código, la IA y el mofu-mofu se encarguen del resto.”*
 
