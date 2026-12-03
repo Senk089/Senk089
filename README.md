@@ -47,7 +47,7 @@ Me gusta elegir herramientas rápidas, ligeras y efectivas para dar vida a cada 
 ### 💌 Conectemos & Colaboraciones
 ¿Te interesa la creación de avatares con IA, la clonación de voz o tienes alguna idea creativa para colaborar? ¡Siempre hay espacio para una charla tranquila con una taza de té!
 
-* 🎵 **TikTok:** `@senk089` | `@Senkoffee`
+* 🎵 **TikTok:** `@senk089`
 * 📺 **YouTube:** `@senk089`
 * 💻 **GitHub:** `Senk089`
 * 📧 **Correo de Creador / Contacto:** *(Coloca aquí tu Gmail exclusivo de @senk089)*
